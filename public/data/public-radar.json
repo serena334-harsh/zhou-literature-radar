@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "schedule": "GitHub Actions · 每日 09:00 洛杉矶时间（公开元数据扫描，可能延后）",
   "topics": [
     {
@@ -1523,6 +1523,22 @@
     }
   ],
   "reports": [
+    {
+      "id": "github-scan-2026-12-02",
+      "checked": "2026-12-02",
+      "summary": "公开元数据扫描：RSP / RIO 两方向，回看 14 天；收录或版本信息变化 0 项。新候选尚待人工核验摘要与全文，不作稿件重叠判断。覆盖仅限列出的检索来源。",
+      "sourceChecks": [
+        "Crossref 题名检索 remote state preparation：0 条候选；原始摘要待人工核对。",
+        "Crossref 题名检索 remote implementation quantum operations：0 条候选；原始摘要待人工核对。",
+        "Crossref 题名检索 quantum operations teleportation：0 条候选；原始摘要待人工核对。"
+      ],
+      "failures": [
+        "arXiv 检索未完成：HTTP Error 403: Forbidden",
+        "arXiv 已有版本核对未完成：HTTP Error 403: Forbidden"
+      ],
+      "changes": [],
+      "baseline": false
+    },
     {
       "id": "github-scan-2026-11-30",
       "checked": "2026-11-30",
